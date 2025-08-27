@@ -28,13 +28,24 @@
         /// </summary>
         private void InitializeComponent()
         {
+            btnNube = new Button();
             SuspendLayout();
+            // 
+            // btnNube
+            // 
+            btnNube.Location = new Point(281, 156);
+            btnNube.Name = "btnNube";
+            btnNube.Size = new Size(226, 98);
+            btnNube.TabIndex = 0;
+            btnNube.Text = "cab";
+            btnNube.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnNube);
             Name = "Form1";
             Text = "Formulario de GitHub";
             Load += Form1_Load;
@@ -42,5 +53,7 @@
         }
 
         #endregion
+
+        private Button btnNube;
     }
 }
