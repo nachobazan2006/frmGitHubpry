@@ -28,19 +28,34 @@
         /// </summary>
         private void InitializeComponent()
         {
+            lblBienvenido = new Label();
             SuspendLayout();
+            // 
+            // lblBienvenido
+            // 
+            lblBienvenido.AutoSize = true;
+            lblBienvenido.Font = new Font("Segoe UI", 48F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblBienvenido.Location = new Point(28, 114);
+            lblBienvenido.Name = "lblBienvenido";
+            lblBienvenido.Size = new Size(744, 86);
+            lblBienvenido.TabIndex = 0;
+            lblBienvenido.Text = "¡Bienvenido al programa!";
             // 
             // frmBienvenida
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Silver;
             ClientSize = new Size(800, 450);
+            Controls.Add(lblBienvenido);
             Name = "frmBienvenida";
-            Text = "Form1";
-         
+            Text = "Bienvenido";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Label lblBienvenido;
     }
 }
