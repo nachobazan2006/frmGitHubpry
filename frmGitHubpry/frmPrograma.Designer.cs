@@ -40,6 +40,7 @@
             btnPresionar.TabIndex = 0;
             btnPresionar.Text = "Presionar";
             btnPresionar.UseVisualStyleBackColor = true;
+            btnPresionar.Click += btnPresionar_Click;
             // 
             // lblTitulo
             // 
