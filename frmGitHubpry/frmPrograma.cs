@@ -1,8 +1,8 @@
 namespace frmGitHubpry
 {
-    public partial class Form1 : Form
+    public partial class frmPrograma : Form
     {
-        public Form1()
+        public frmPrograma()
         {
             InitializeComponent();
         }

@@ -1,6 +1,6 @@
 ﻿namespace frmGitHubpry
 {
-    partial class Form1
+    partial class frmPrograma
     {
         /// <summary>
         ///  Required designer variable.
@@ -28,32 +28,47 @@
         /// </summary>
         private void InitializeComponent()
         {
-            btnNube = new Button();
+            btnPresionar = new Button();
+            lblTitulo = new Label();
             SuspendLayout();
             // 
-            // btnNube
+            // btnPresionar
             // 
-            btnNube.Location = new Point(281, 156);
-            btnNube.Name = "btnNube";
-            btnNube.Size = new Size(226, 98);
-            btnNube.TabIndex = 0;
-            btnNube.Text = "cab";
-            btnNube.UseVisualStyleBackColor = true;
+            btnPresionar.Location = new Point(281, 268);
+            btnPresionar.Name = "btnPresionar";
+            btnPresionar.Size = new Size(226, 98);
+            btnPresionar.TabIndex = 0;
+            btnPresionar.Text = "Presionar";
+            btnPresionar.UseVisualStyleBackColor = true;
             // 
-            // Form1
+            // lblTitulo
+            // 
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI", 48F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblTitulo.Location = new Point(142, 26);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(515, 86);
+            lblTitulo.TabIndex = 1;
+            lblTitulo.Text = "Presione el boton";
+            // 
+            // frmPrograma
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Silver;
             ClientSize = new Size(800, 450);
-            Controls.Add(btnNube);
-            Name = "Form1";
+            Controls.Add(lblTitulo);
+            Controls.Add(btnPresionar);
+            Name = "frmPrograma";
             Text = "Formulario de GitHub";
             Load += Form1_Load;
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
-        private Button btnNube;
+        private Button btnPresionar;
+        private Label lblTitulo;
     }
 }
